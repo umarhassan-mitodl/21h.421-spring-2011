@@ -1,0 +1,58 @@
+{
+  "term": "Spring",
+  "year": "2011",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Science",
+      "Earth Science",
+      "Climate Studies"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Ecology"
+    ],
+    [
+      "Science",
+      "Earth Science",
+      "Environmental Science"
+    ],
+    [
+      "Humanities",
+      "History",
+      "Modern History"
+    ]
+  ],
+  "legacy_uid": "055b6956-6e82-4cea-8320-ed6e36848486",
+  "instructors": {
+    "content": [
+      "c03f2fc6-bc6a-e647-a7b1-3baa451f2a05"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "7af34552-6b6a-9ee3-89ac-6fb641fd3264",
+    "website": "21h-421-introduction-to-environmental-history-spring-2011"
+  },
+  "course_title": "Introduction to Environmental History",
+  "course_description": "Focusing primarily on the period since 1500, explores the influence of climate, topography, plants, animals, and microorganisms on human history and the reciprocal influence of people on the environment. Topics include the European encounter with the Americas, the impact of modern technology, and the historical roots of the current environmental crisis.\n",
+  "department_numbers": [
+    "21H"
+  ],
+  "extra_course_numbers": "21H.185",
+  "primary_course_number": "21H.421",
+  "course_image_thumbnail": {
+    "content": "a2852fbe-6eee-5d5c-a74f-c911d6c35614",
+    "website": "21h-421-introduction-to-environmental-history-spring-2011"
+  },
+  "learning_resource_types": [
+    "Written Assignments with Examples"
+  ],
+  "site_uid": "67aa6d28-46b7-4f73-a91a-c043b77ea0e6",
+  "site_short_id": "21h.421-spring-2011",
+  "site_url_path": "courses/21h-421-introduction-to-environmental-history-spring-2011",
+  "title": "Course Metadata"
+}
